@@ -1,0 +1,13 @@
+name: KiwiBoard
+version: ${project.version}
+main: pl.kiwihub.board.KiwiBoard
+api-version: "1.13"
+softdepend: [Vault, PlaceholderAPI]
+commands:
+  kiwiboard:
+    description: Przeładuj konfigurację scoreboardu
+    usage: /kiwiboard reload
+    permission: kiwiboard.admin
+permissions:
+  kiwiboard.admin:
+    default: op

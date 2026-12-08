@@ -1,0 +1,22 @@
+# Co ile ticków odświeżać scoreboard (20 = 1 sekunda)
+update-interval: 20
+
+# Tytuł scoreboardu
+title: "&a&lKIWI&f&lHUB&a&l.PL"
+
+# Linie (od góry do dołu, max 15)
+# Dostępne zmienne: {player} {clan} {hearts} {playtime} {balance} {kills} {deaths}
+lines:
+  - "&b✦ &aGracz: &b{player}"
+  - "&6⚑ &aKlan: &6{clan}"
+  - "&c❤ &aSerca: &c{hearts}"
+  - "&e⌛ &aCzas gry: &a{playtime}"
+  - "&a$ &aStan konta: &a{balance}$"
+  - "&c⚔ &aZabójstwa: &c{kills}"
+  - "&7☠ &aŚmierci: &7{deaths}"
+
+# Placeholder PlaceholderAPI zwracający nazwę klanu (jeśli używasz pluginu klanów)
+# Przykład dla SimpleClans: "%simpleclans_clan_name%"
+# Zostaw puste, aby zawsze pokazywało "Brak"
+clan-placeholder: ""
+clan-none: "Brak"
